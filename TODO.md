@@ -7,3 +7,6 @@
 - Say "boop" to my cat (or dog, or mom)
 - Jump on the bed 7 times
 - Make a paper airplane that actually flie
+
+- Put socks on my hands and pretend I’m a puppet  
+- Whisper “you’re awesome” to my reflection in the mirror
